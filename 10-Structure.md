@@ -7,7 +7,7 @@ Controllers in Kamele are able to load views for you, just override the construc
 These interact with the database and model objects and actions. Models are used mainly as interface to the database and should be handled as such.
 
 ## Views
-Views consist of static HTML and some Kamele templating language. This templating language can be used to dynamically shape views. More on this on the [Kamele Templating Language](http://nourlyet.com/) page.
+Views consist of static HTML and some Kamele templating language. This templating language can be used to dynamically shape views. More on this on the [Kamele Templating Language](hhttps://github.com/goldenice/Kamele-Framework-2/wiki/11-Kamele-Templating-Language) page.
 
 ## Libraries
 In Kamele 1.3 libraries were introduced. Until 2.0 they were located in `/system/lib`. As per Kamele 2.0 they have moved to their own directory, namely `/libraries`
